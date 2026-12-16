@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/suoten/jt-engine/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg" alt="License"></a>
-  <a href="https://github.com/suoten/jt-engine/releases"><img src="https://img.shields.io/github/v/release/suoten/jt-engine?color=green" alt="Release"></a>
+  <a href="https://github.com/suoten/JTEngine/blob/master/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg" alt="License"></a>
+  <a href="https://github.com/suoten/JTEngine/releases"><img src="https://img.shields.io/github/v/release/suoten/jt-engine?color=green" alt="Release"></a>
   <img src="https://img.shields.io/badge/Go-1.22%2B-00ADD8?logo=go" alt="Go">
-  <a href="https://github.com/suoten/jt-engine/pkgs/container/jt-engine"><img src="https://img.shields.io/badge/Docker-ghcr.io%2Fsuoten%2Fjt--engine-2496ED?logo=docker&logoColor=white" alt="Docker"></a>
-  <a href="https://github.com/suoten/jt-engine/stargazers"><img src="https://img.shields.io/github/stars/suoten/jt-engine?style=social" alt="Stars"></a>
+  <a href="https://github.com/suoten/JTEngine/pkgs/container/jt-engine"><img src="https://img.shields.io/badge/Docker-ghcr.io%2Fsuoten%2Fjt--engine-2496ED?logo=docker&logoColor=white" alt="Docker"></a>
+  <a href="https://github.com/suoten/JTEngine/stargazers"><img src="https://img.shields.io/github/stars/suoten/JTEngine?style=social" alt="Stars"></a>
 </p>
 
 <p align="center">
@@ -284,7 +284,7 @@ Go 1.22+ / Gin / Zap / Viper · Vue 3 / Vite / Element Plus / Pinia · TDengine 
 ## 🤝 联系与社区
 
 - 💬 QQ 交流群：**1109976461**（技术交流 · 问题反馈 · 使用答疑）
-- 🐛 问题反馈：[GitHub Issues](https://github.com/suoten/jt-engine/issues)
+- 🐛 问题反馈：[GitHub Issues](https://github.com/suoten/JTEngine/issues)
 - 🇨🇳 国内镜像：[Gitee](https://gitee.com/suoten/jt-engine)
 - 🌐 官网：https://www.jtengine.cn （付费模块 · 技术支持 · 商业授权）
 - 🛒 模块商店：https://www.jtengine.cn/store
